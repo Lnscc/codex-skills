@@ -24,7 +24,7 @@ Rufe für den aktuellen Chat `set_thread_title` mit dem gewählten Titel auf und
 
 - Verwende die Sprache des Nutzers beziehungsweise die vorherrschende Sprache des Chats.
 - Formuliere möglichst 3 bis 7 Wörter und bleibe unter 60 Zeichen.
-- Nenne das konkrete Ergebnis, Artefakt oder Problem. Übernimm wichtige Projekt-, Produkt- und Eigennamen aus dem Chat.
+- Beginne mit dem konkreten Ergebnis, Artefakt oder Problem, ohne einen Projektnamen als Präfix. Nenne das Projekt nur, wenn es zur Unterscheidung nötig ist; übernimm fachlich wichtige Produkt- und Eigennamen.
 - Formuliere so, dass der Titel in einer Liste ähnlicher Chats unterscheidbar bleibt.
 - Vermeide generische Titel wie „Hilfe“, „Frage“, „Neuer Chat“, „Projekt bearbeiten“ oder „Problem lösen“.
 - Verwende keine Emojis, Anführungszeichen, abschließenden Satzzeichen oder Datumsangaben, sofern sie nicht ausdrücklich gewünscht beziehungsweise fachlich entscheidend sind.
