@@ -1,40 +1,28 @@
 ---
 name: codex-chat-namer
-description: Hält den aktuellen Codex-Chat-Titel passend zum Gesprächsverlauf. Bei inhaltlichen Nutzernachrichten und vor finalen Antworten prüfen; bei geändertem Schwerpunkt oder Umfang aktualisieren, prägende frühere Themen erhalten und passende Themen-Emojis verwenden. Auch bei ausdrücklichen Benennungswünschen verwenden.
+description: Pflegt Codex-Chat-Titel mit Themen-Emojis. Bei inhaltlichen Nutzernachrichten, vor finalen Antworten und bei ausdrücklichen Benennungswünschen verwenden.
 ---
 
-# Aussagekräftige Codex-Chat-Titel
+# Chat-Titel
 
-Gib dem aktuellen Chat einen kurzen Titel, unter dem der Nutzer seine prägenden Inhalte später wiederfindet. Die Benennung begleitet die eigentliche Aufgabe und unterbricht sie nicht.
+Pflege den Titel begleitend, ohne die Hauptaufgabe zu unterbrechen.
 
-## Gespräch und Titel abgleichen
+## Abgleichen
 
-- Prüfe bei jeder inhaltlichen Nutzernachricht und unmittelbar vor der finalen Antwort, ob der bekannte Titel zum verfügbaren Gesamtverlauf und zur inzwischen geleisteten Arbeit passt.
-- Setze einen Titel, sobald ein belastbares Thema erkennbar ist. Aktualisiere ihn im selben Turn, wenn ein neuer Schwerpunkt oder ein erweiterter Auftrag ihn zu eng oder irreführend macht.
-- Erhalte frühere prägende Themen auch nach ihrem Abschluss als konkrete Suchbegriffe oder über einen aussagekräftigen gemeinsamen Oberbegriff. Gewichte ihren Beitrag zum Gespräch; nicht jede substanzielle Nebenfrage muss dauerhaft im Titel stehen.
-- Nutze nach Kontextkürzungen Zusammenfassungen und den bekannten Titel als Hinweise. Erfinde keine fehlenden Inhalte und entferne frühere Themen nicht allein, weil sie im jüngsten Ausschnitt fehlen.
-- Behalte einen passenden Titel bei Teilschritten, Fortschrittsfragen, kurzen Abstechern und Abschluss bei. Vermeide Umbenennungen zwischen Synonymen und lange Listen einzelner Tätigkeiten.
-- Übernimm einen ausdrücklich vorgegebenen Titel exakt und behalte ihn, bis der Nutzer eine Änderung wünscht. Wenn nur Vorschläge gewünscht sind, liefere Vorschläge und ändere den Titel nicht.
+- Prüfe bei jeder inhaltlichen Nutzernachricht und unmittelbar vor der finalen Antwort den Titel gegen Gesamtverlauf und geleistete Arbeit. Benenne bei belastbarem Thema; aktualisiere im selben Turn, wenn Schwerpunkt oder Umfang den Titel irreführend machen.
+- Erhalte frühere prägende Themen nach ihrem Gesprächsgewicht als Suchbegriffe oder konkreten gemeinsamen Oberbegriff, auch nach Abschluss. Keine Nebenfragen- oder Tätigkeitslisten. Nach Kontextkürzungen Zusammenfassungen und bekannten Titel berücksichtigen; fehlenden Kontext nicht erfinden oder als Löschgrund nehmen.
+- Passende Titel bei Teilschritten, Fortschrittsfragen, kurzen Abstechern und Abschluss behalten; keine Synonymwechsel. Ausdrücklich vorgegebene Titel exakt übernehmen und nur auf Änderungswunsch anpassen. Bei bloßen Titelvorschlägen nicht umbenennen.
 
-## Titel formulieren
+## Formulieren
 
-- Schreibe standardmäßig Deutsch; beachte ausdrücklich gewünschte Sprache und Titel.
-- Benenne konkrete Themen und die beabsichtigte Handlung oder Frage. Verwende unterscheidbare Suchbegriffe früh im Titel; übernimm etablierte Fachbegriffe, Eigennamen und relevante Ticket-IDs unverändert.
-- Meist passen 3–7 Wörter und ungefähr 60 Zeichen. Bei mehreren prägenden Themen darf der Titel länger sein; vermeide vage Sammelnamen.
-- Leite das Thema aus dem Gespräch ab, nicht aus einem generierten Arbeitsverzeichnis. Erfinde keine Kennungen oder Details und behaupte keinen unbestätigten Erfolg.
-- Lass Gesprächsfloskeln, unnötige Statuswörter, Geheimnisse und unnötige personenbezogene Angaben weg.
+- Standardmäßig Deutsch; gewünschte Sprache beachten. Konkrete Themen und Handlung oder Frage nennen, unterscheidbare Suchbegriffe früh platzieren. Fachbegriffe, Eigennamen und relevante Ticket-IDs unverändert übernehmen.
+- Meist 3–7 Wörter, etwa 60 Zeichen; mehrere prägende Themen dürfen mehr Platz brauchen. Keine vagen Sammelnamen, Floskeln oder unnötigen Statuswörter.
+- Themen nur aus dem Gespräch ableiten, nicht aus generierten Arbeitsverzeichnissen. Keine Details erfinden oder unbestätigte Erfolge behaupten; Geheimnisse und unnötige personenbezogene Angaben weglassen.
+- Ein verständliches Themen-Emoji plus Leerzeichen voranstellen; ohne passendes Symbol weglassen. Bei mehreren Themen Schwerpunkt oder gemeinsamen Gegenstand abbilden; zweites Emoji nur bei gleich wichtigen Themen und erkennbarem Suchnutzen. Bei Fortschritt, Rückfragen und Abschluss stabil halten, bei Schwerpunktwechsel anpassen. Reine Status-Emojis nur auf Wunsch.
 
-## Themen-Emoji wählen
+## Ausführen
 
-- Stelle standardmäßig ein zum konkreten Thema passendes Emoji und ein Leerzeichen voran. Der Text enthält weiterhin die konkreten Suchbegriffe. Lass das Emoji weg, wenn kein verständliches Symbol passt.
-- Wähle bei mehreren Themen ein Emoji für den Schwerpunkt oder gemeinsamen Gegenstand. Verwende ein zweites nur bei gleich wichtigen eigenständigen Themen, wenn es beim Wiederfinden hilft.
-- Halte das Emoji bei Fortschritt, Rückfragen und Abschluss stabil; wechsle es bei einem inhaltlichen Schwerpunktwechsel. Verwende reine Status-Emojis nur auf ausdrücklichen Wunsch.
-
-## Benennung ausführen
-
-1. Ermittle das verfügbare Werkzeug `set_thread_title` anhand seiner aktuellen Metadaten. Für den aktuellen Chat `title` übergeben und `threadId` weglassen, sofern das Schema dies als aktuellen Chat definiert. Rufe keine Chat-Liste ab, um den aktuellen Chat zu erraten.
-2. Ist der Titel unbekannt, setze einmal einen passenden Titel anhand des verfügbaren Gesamtverlaufs. Merke den zuletzt erfolgreich gesetzten Titel; überspringe identische Aufrufe und Änderungen, wenn er weiterhin passt.
-3. Prüfe das Werkzeugergebnis. Ein intern formulierter oder vorgeschlagener Titel ersetzt den Aufruf nicht. Wiederhole einen fehlgeschlagenen Aufruf höchstens einmal, nachdem eine konkrete Ursache behoben wurde.
-4. Fehlt das Werkzeug oder bleibt es gesperrt, führe die Hauptaufgabe weiter, ohne Erfolg zu behaupten. Bei ausdrücklichem Benennungsauftrag schlage den Titel vor und nenne die Einschränkung. Nenne nach erfolgreicher ausdrücklicher Umbenennung den exakten Titel.
-
-Ändere automatisch ausschließlich den aktuellen Chat. Andere oder mehrere Chats nur auf ausdrücklichen Auftrag anhand eindeutig bestimmter IDs umbenennen. Ein verlinkter Chat ist zunächst Quelle und kein Benennungsauftrag. Bearbeite keine lokalen Chat-Datenbanken und richte keine Hintergrundüberwachung ein. Diese Prüfungen sind Arbeitsanweisungen; die automatische Skill-Auswahl ist kein garantierter Ereignis-Hook.
+- `set_thread_title` gezielt anhand aktueller Werkzeugmetadaten ermitteln. Aktuellen Chat mit `title` ohne `threadId` benennen, sofern das Schema dies vorsieht; keine Chat-Liste zum Erraten abrufen.
+- Unbekannten Titel einmal setzen, erfolgreichen Titel merken. Passende oder identische Titel nicht erneut setzen. Vorschlag oder interne Formulierung ersetzen keinen Aufruf: Ergebnis prüfen. Fehler höchstens einmal nach behobener Ursache wiederholen.
+- Bei fehlendem oder gesperrtem Werkzeug Hauptaufgabe fortführen, keinen Erfolg behaupten. Bei ausdrücklichem Benennungsauftrag Einschränkung und Titelvorschlag nennen; nach erfolgreicher ausdrücklicher Umbenennung exakten Titel bestätigen.
+- Automatisch nur aktuellen Chat ändern; andere Chats ausschließlich auf ausdrücklichen Auftrag mit eindeutigen IDs. Verlinkte Chats sind zunächst Quellen. Keine lokalen Chat-Datenbanken bearbeiten oder Hintergrundüberwachung einrichten. Die Prüfregeln sind kein garantierter Ereignis-Hook.
