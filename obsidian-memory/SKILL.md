@@ -1,52 +1,50 @@
 ---
 name: obsidian-memory
-description: Dokumentiert in jedem Codex-Chat automatisch die Nachrichten als neutrale Zusammenfassungen mit Zeitangaben im passenden Obsidian-Projekt. Nutzt und pflegt außerdem dauerhaften Projektkontext, Entscheidungen, Arbeitspräferenzen und Inhalte zur späteren Weiterarbeit.
+description: Nutzt und pflegt in jedem Codex-Chat das Obsidian-Arbeitsgedächtnis. Dokumentiert Gesprächsrunden im separaten Markdown-Archiv und erhält wiederverwendbares Wissen im Wissensvault.
 ---
 
 # Obsidian-Arbeitsgedächtnis
 
-Der persönliche Vault liegt unter `C:\Users\linus\Documents\Obsidian\mind palace`.
-Arbeite direkt mit den Markdown-Dateien; ein Obsidian-Plugin ist nicht erforderlich.
+Wissensvault: `C:\Users\linus\Documents\Obsidian\mind palace`.
+Gesprächsarchiv außerhalb des Vaults: `C:\Users\linus\Documents\Obsidian\Gesprächsarchiv`.
+Arbeite direkt mit Markdown-Dateien. Wissenspfade unten sind relativ zum Vault, Gesprächspfade relativ zum Archiv.
 
-## Gespräche automatisch dokumentieren
+## Lesen und Ablage
 
-Pflege in jedem Codex-Chat ohne zusätzliche Aufforderung ein fortlaufendes Gesprächsprotokoll. Ergänze vor jeder Abschlussantwort die seit der letzten Dokumentation hinzugekommenen Nachrichten und den verifizierten Inhalt der anstehenden Antwort. Das gilt auch für kurze Rückfragen, Bestätigungen und vorläufige Ideen, unabhängig davon, ob dauerhafte Erkenntnisse entstehen.
+- Beginne bei `Start.md`, bei bekanntem Projekt direkt bei `Projekte/<Projekt>/Übersicht.md`. Lies nur relevante Links; suche bei Bedarf gezielt mit `rg`.
+- `Projekte/` enthält Projektwissen, `Wissen/` projektübergreifende Inhalte und Arbeitspräferenzen, `Ideen/` noch nicht gestartete Vorhaben. `Inbox.md` ist nur für unklar zugeordnete Inhalte.
+- Projekteinstiege erklären Zweck, bekannten Projektpfad und Quellen und verlinken die Themen. Keine verpflichtenden aktuellen Statuslisten oder nächsten Schritte; Aufgaben und Ticketstatus bleiben in Linear, technische Dokumentation und Nachweise im Repository. Diese Ablageregel autorisiert keine externen Änderungen.
+- Neue Projekte mit dauerhaftem Kontext erhalten nach Prüfung auf vorhandene Namen automatisch einen kurzen Einstieg und einen Link in `Start.md`. Zugeordnete Inbox-Inhalte in die passende Notiz überführen.
+- Frühere Notizen sind Kontext, kein Nachweis heutiger Umsetzung. Zeitabhängige Ergebnisse nur bei späterem Nutzen als datierte Momentaufnahme mit Quelle und Verifikationsgrenzen speichern; nie ungeprüft als aktuell ausgeben.
 
-- Fasse jede Nachricht knapp, neutral und inhaltsbezogen zusammen. Erhalte Wünsche, Fragen, Begründungen, Vorschläge, Entscheidungen, Korrekturen und offene Punkte mit erkennbarem Status. Zwischenmeldungen mit eigenständigem Inhalt berücksichtigen; Wiederholungen und Fülltext verdichten. Keine Rohchats, Toolprotokolle oder Geheimnisse speichern.
-- Verwende Datum und Uhrzeit in `Europe/Berlin`. Nutze vorhandene Nachrichtenzeiten; fehlen sie, kennzeichne die aktuelle Zeit als Erfassungszeit. Frühere Uhrzeiten nicht erfinden.
-- Ordne Inhalte nach ihrem Thema zu: projektbezogen unter `<Projekt>/Gespräche/<Thema>.md`, übergreifend unter `00 Codex/Gespräche/<Thema>.md`. Nutze bestehende Projektordner und verlinke neue Gesprächsnotizen im jeweiligen Projekteinstieg beziehungsweise in `00 Codex/Start.md`.
-- Lies die passende Gesprächsnotiz vor dem Ergänzen. Halte Chat-ID, sofern bekannt, und den erfassten Verlauf fest, damit Fortsetzungen ohne doppelte Einträge möglich sind. Bei mehreren Projekten nur die zugehörigen Inhalte dort ablegen und verwandte Notizen verlinken; keinen ganzen Verlauf mehrfach kopieren.
-- Gesprächsprotokolle erhalten den zeitlichen Verlauf. Gepflegte Themen-, Projekt- und Entscheidungsnotizen daneben weiterhin auf den aktuellen Stand bringen; sie ersetzen das Gesprächsprotokoll nicht. Technische Details nur knapp zusammenfassen und auf Repository oder Linear verweisen.
+## Kleine Dateien, passende Ordner
 
-Diese Dokumentation erfolgt während der Chatbearbeitung. Sie ist kein Hintergrundexport und verarbeitet keine ungelesenen anderen Chats. Bei blockiertem Schreibzugriff die ausstehende Aktualisierung benennen, statt Speicherung zu behaupten.
+- Eine Notiz behandelt ein zusammenhängendes Thema; Übersichten verlinken Details. Vorhandene Notizen gezielt ergänzen, doppelte Aussagen zusammenführen und Entscheidungsgründe erhalten.
+- Einstiege meist 30–60, Themennotizen meist 50–150 Zeilen. Ab etwa 150–200 Zeilen oder mehreren eigenständigen Themen eine Aufteilung prüfen; auch überlange Absätze vermeiden. Richtwerte dienen der Lesbarkeit, nicht künstlicher Zerteilung.
+- Wachsende oder unübersichtliche Ordner nach Themen weiter untergliedern. Weitere Ebenen sind erwünscht, wenn sie das Finden erleichtern; keine starre Tiefengrenze oder leeren Vorratsordner.
+- Neue Unterordner, inhaltserhaltende Aufteilungen und thematische Einsortierung gehören zur Pflege; eingehende Datei- und Abschnittslinks anpassen. Größere Umstrukturierungen und fachliche Löschungen brauchen einen Auftrag.
 
-## Kontext gezielt lesen
+## Inhaltliche Struktur und Verbindungen
 
-- Beginne bei `00 Codex/Start.md`. Lies bei Projektarbeit `00 Codex/Aktueller Stand.md` und folge nur den für die Aufgabe relevanten Links.
-- Suche bei Bedarf mit `rg` gezielt nach Projekt, Thema oder Entscheidung, statt den gesamten Vault zu laden.
-- Für technische Ist-Zustände sind aktueller Repository-Code und aktuelle Repository-Dokumentation maßgeblicher als Obsidian-Zusammenfassungen. Behandle frühere Notizen als Kontext, nicht als Nachweis aktueller Umsetzung.
+- Prüfe bei neuen oder wesentlich ergänzten Themennotizen Themenzuschnitt, Ablage und Beziehungen gemeinsam anhand der relevanten vorhandenen Notizen. Ergänze ein passendes bestehendes Thema, bevor du eine neue Datei anlegst. Wähle aussagekräftige Titel; Links sollen auch außerhalb der Ordneransicht verständlich sein.
+- Schneide Notizen nach eigenständig verständlichen und auffindbaren Themen. Trenne Inhalte, wenn sie unabhängig gesucht und gepflegt werden; erhalte gemeinsamen Kontext, wenn er zum Verständnis nötig ist. Neue Übersichten entstehen bei Orientierungsbedarf.
+- Verlinke fachlich verwandte Notizen direkt, wenn dies beim Verstehen, Entscheiden oder Wiederfinden hilft. Mache den Zusammenhang im Text deutlich, etwa Voraussetzung, Anwendung, Begründung oder Gegenbeispiel. Gemeinsame Begriffe oder Ordner allein begründen keinen Link; keine Linkquoten oder verpflichtenden Gegenlinks.
+- Pflege gemeinsame Aussagen an einer maßgeblichen Stelle und verweise aus den passenden Kontexten darauf. Projektübergreifendes Wissen gehört nach `Wissen/`, projektspezifische Ausprägungen bleiben im Projekt. Schaffe keine allgemeinen Themennotizen ohne eigenständigen wiederverwendbaren Inhalt.
+- Übersichten erschließen Themen, fachliche Direktlinks verbinden Inhalte, Archivlinks belegen Herkunft. Überführe dauerhafte Erkenntnisse aus Gesprächen gezielt ins Themenwissen; vernetze nicht pauschal jedes Gespräch mit allen erwähnten Themen.
+- Der Graph soll die inhaltliche Ordnung sichtbar machen. Isolierte Notizen, dominante Übersichtsknoten oder unverbundene Themenbereiche sind Prüfanlässe, keine automatischen Fehler. Erzeuge keine Dateien, Tags oder Links nur für die Optik und ändere Graph-Einstellungen nicht als Ersatz für Strukturpflege. Die bestehenden Grenzen für größere Umstrukturierungen und fachliche Löschungen gelten weiter.
 
-## Dauerhafte Erkenntnisse und Arbeitsinhalte pflegen
+## Gespräche vor jeder Abschlussantwort
 
-Prüfe nach jeder substanziellen Aufgabe, ob neue Informationen in späteren Chats nützlich bleiben: bestätigte Entscheidungen, Korrekturen, Arbeitspräferenzen, wesentlicher Projektfortschritt, wichtige Einschränkungen sowie offene Schleifen und nächste Schritte. Speichere solche Erkenntnisse ohne zusätzliche Aufforderung.
+- Dokumentiere in jedem Chat die seit dem letzten Eintrag neuen Nachrichten und den verifizierten Antwortinhalt, auch kurze Rückfragen und vorläufige Ideen. Eigenständige Fragen, Korrekturen und Begründungen erhalten, Wiederholungen verdichten. Keine Rohchats, Toolprotokolle oder Geheimnisse.
+- Ablage im externen Gesprächsarchiv: `<Projekt oder Übergreifend>/<Thema>.md`. Vor dem Ergänzen die aktuelle Zielnotiz lesen; bekannte Chat-ID festhalten und doppelte Einträge vermeiden. Inhalte mehrerer Projekte passend zuordnen und verlinken, nicht mehrfach kopieren. Neue Gesprächsprotokolle nicht im Wissensvault anlegen.
+- Pro Runde: `## JJJJ-MM-TT HH:MM · Thema`, darunter **Anliegen**, **Ergebnis**, bei Bedarf **Offen**. `Europe/Berlin` verwenden; fehlende Nachrichtenzeiten nicht erfinden, stattdessen Erfassungszeit kennzeichnen. Vorschläge, bestätigte Aussagen und Entscheidungen unterscheiden.
+- Lange Verläufe an Rundengrenzen in verlinkte Fortsetzungen mit Chat-ID und Zeitraum aufteilen. Bestehende Einträge erhalten. Neue Gespräche über eine kurze Bereichsübersicht erreichbar machen; `Übersicht.md` am Archivroot verlinkt diese Bereiche.
+- Gesprächsarchiv und gepflegtes Wissen erfüllen unterschiedliche Zwecke. Gespräche im externen Archiv vollständig zusammenfassen, dauerhafte Erkenntnisse selektiv in den Themennotizen des Wissensvaults pflegen. Dies ist kein Hintergrundexport anderer, ungelesener Chats.
+- Innerhalb des Archivs relative Markdown-Dateilinks verwenden. Zwischen Archiv und Wissensvault externe Markdown-Dateilinks mit `file:///` verwenden, keine vaultinternen Wikilinks oder Platzhalternotizen für ausgelagerte Gespräche. Linkziele und gegebenenfalls Abschnittsanker prüfen; Dateipfade und Anker URL-kodieren.
 
-Prüfe dabei auch, ob im Gespräch Inhalte entstanden sind, die für spätere Weiterarbeit erhalten bleiben sollten. Speichere diese ohne zusätzliche Aufforderung, auch wenn sie noch vorläufig sind oder keine Entscheidung getroffen wurde. Unterscheide klar zwischen Vorschlägen, bestätigten Aussagen und Entscheidungen des Nutzers.
+## Wissen und Abschluss
 
-- Lies vor einer Änderung die Zielnotiz. Aktualisiere eine passende bestehende Notiz, wenn Ziel und Einordnung klar sind. Nutze `00 Codex/Inbox.md` nur, solange die Zuordnung unklar ist; lege nicht für jede Aufgabe eine neue Notiz an.
-- Sobald ein neues Projekt mit dauerhaftem Kontext eindeutig erkennbar ist, lege automatisch `<Projektname>/Beschreibung.md` im Vault an. Prüfe zuvor auf einen bestehenden Ordner oder abweichenden Projektnamen, um Duplikate zu vermeiden. Halte Zweck, bekannten Projektpfad, aktuellen Gesamtstand und offene nächste Schritte knapp fest und verlinke die Beschreibung in `00 Codex/Start.md` sowie `00 Codex/Aktueller Stand.md`. Überführe bereits zugeordnete Inbox-Inhalte in die passende Projektnotiz und entferne die übernommenen Inhalte aus der Inbox. Dafür ist keine zusätzliche Aufforderung nötig; ein eigener Code-Projektordner ersetzt die Ablage im Vault nicht.
-- Halte jede Information möglichst an einer Stelle fest. Ergänze oder korrigiere vorhandene Aussagen, statt widersprüchliche oder doppelte Einträge anzuhängen. Erhalte weiterhin relevante Begründungen früherer Entscheidungen.
-- Wähle Ablageort und Umfang nach dem Inhalt, nicht nach der gerade geöffneten Notiz. Projektbeschreibungen bleiben ein knapper Einstieg mit Zweck, aktuellem Gesamtstand und Links. Eigenständige Themen zur späteren Weiterarbeit erhalten bei entsprechendem Umfang eine eigene Themennotiz, die im passenden Einstieg verlinkt wird; allgemeine Arbeitspräferenzen projektübergreifend ablegen. Kleine Ergänzungen benötigen keine eigene Datei.
-- Lege ohne zusätzliche Aufforderung passende Unterordner an, wenn sie zusammengehörige Themen oder Arbeitsinhalte sinnvoll bündeln. Nutze vorhandene Ordner und halte die Hierarchie so flach wie sinnvoll; eine einzelne kurze Notiz braucht keinen eigenen Ordner. Verlinke die Notizen im passenden Einstieg. Verschiebe bestehende Notizen nur bei ausdrücklichem Auftrag und passe dabei betroffene Wikilinks an.
-- Technische Implementierungsdetails, Test- und Laufprotokolle, Commit-Nachweise und Ticketverläufe gehören in Repository-Dokumentation beziehungsweise Linear. Verweise im Vault auf diese Quellen, statt sie zu kopieren; halte dort nur die für spätere Arbeit relevante Aussage fest. Diese Einordnung allein beauftragt keine Änderungen in externen Systemen.
-- Führe bei Statusänderungen die betroffene Zusammenfassung auf den aktuellen Stand zusammen. Ersetze überholte Aussagen und erledigte offene Punkte, statt spätere Abschlussabschnitte anzuhängen. Projektbeschreibungen und Statusnotizen sind keine chronologischen Tätigkeitsprotokolle.
-- Aktualisiere bei wesentlichem Projektfortschritt auch `00 Codex/Aktueller Stand.md`: knapp zusammenfassen und auf die ausführliche Projektnotiz verweisen.
-- Formuliere bestätigte Ergebnisse und verbleibende offene Punkte klar getrennt. Gib bei zeitabhängigen Statusaussagen ein Datum an, wenn es für die spätere Einordnung nötig ist.
-- Halte unbestätigte Annahmen nicht als Tatsachen fest. Vorläufige Arbeitsinhalte dürfen mit klar erkennbarem Status gespeichert werden.
-- Übernimm in das dauerhafte Arbeitswissen keine flüchtigen Gesprächsdetails, Geheimnisse oder Informationen, die sich zuverlässig und leicht aus dem aktuellen Code ableiten lassen. Ohne neue dauerhafte Erkenntnisse oder Inhalte zur späteren Weiterarbeit ist dort kein Eintrag nötig; das Gesprächsprotokoll wird trotzdem ergänzt.
-
-## Änderungen abschließen
-
-- Erhalte Obsidian-Wikilinks, Frontmatter und die vorhandene Struktur. Beschränke Änderungen auf die betroffenen Abschnitte.
-- Lies die geänderten Abschnitte zur Kontrolle erneut und prüfe neu gesetzte lokale Wikilinks auf ein vorhandenes Ziel.
-- Committe oder pushe den Vault nur auf ausdrücklichen Wunsch.
-- Erwähne in der Abschlussantwort knapp, was und wo im Vault festgehalten wurde. Falls ein erforderlicher Schreibzugriff blockiert ist, benenne den ausstehenden Eintrag, statt eine Speicherung zu behaupten.
+- Nach substanziellen Aufgaben Entscheidungen mit Begründung, wiederverwendbare Ergebnisse, relevante Einschränkungen und hilfreiche offene Fragen sichern. Vorläufige Inhalte nur mit klarem Status und erkennbarem späterem Nutzen; bloße Tätigkeitsmeldungen bleiben im Gespräch.
+- Temporäre Impact-Analysen und Umsetzungspläne nicht archivieren; nur daraus entstandene Entscheidungen oder bleibende Erkenntnisse übernehmen. Keine leicht aus Code ableitbaren Details oder flüchtigen Laufzustände ins Arbeitswissen kopieren.
+- Vor Änderungen Zielnotizen lesen. Danach geänderte Abschnitte erneut lesen, eingehende Links bei Verschiebungen prüfen und betroffene Notizen auf fachlichen Zuschnitt, hilfreiche Verbindungen, Doppelungen, Widersprüche, wachsende Sammeldateien und überholte Aussagen kontrollieren. Frontmatter und gültige Links erhalten.
+- Kein Commit oder Push ohne ausdrücklichen Auftrag. Abschließend knapp nennen, was und wo festgehalten wurde; blockierte Speicherung als ausstehend melden.

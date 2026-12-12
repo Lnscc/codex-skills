@@ -19,9 +19,10 @@ nach einer Bestätigung.
 
 Verwende `$obsidian-memory` in jedem Codex-Chat. Dokumentiere vor jeder
 Abschlussantwort die neuen Nachrichten und den verifizierten Antwortinhalt
-als kurze, neutrale Zusammenfassungen mit Datum und Uhrzeit im Vault.
-Ordne sie dem passenden Projekt zu; übergreifende Themen bleiben zentral.
+als kurze, neutrale Zusammenfassungen mit Datum und Uhrzeit im externen
+Gesprächsarchiv gemäß Skill. Ordne sie dem passenden Projekt zu; übergreifende
+Themen bleiben zentral.
 Das geschieht ohne zusätzliche Aufforderung, auch bei kurzen Rückfragen.
 Prüfe außerdem nach jeder substanziellen Aufgabe, ob neue dauerhafte
-Erkenntnisse entstanden sind, und pflege sie gemäß dem Skill im Arbeitswissen.
+Erkenntnisse entstanden sind, und pflege sie gemäß dem Skill im Wissensvault.
 Erwähne am Ende knapp, was festgehalten wurde.
