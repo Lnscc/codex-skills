@@ -16,6 +16,7 @@ Pflege den Titel begleitend, ohne die Hauptaufgabe zu unterbrechen.
 ## Formulieren
 
 - Standardmäßig Deutsch; gewünschte Sprache beachten. Konkrete Themen und Handlung oder Frage nennen, unterscheidbare Suchbegriffe früh platzieren. Fachbegriffe, Eigennamen und relevante Ticket-IDs unverändert übernehmen.
+- Auf das optionale Themen-Emoji folgen Aufgabe, Frage oder relevante Ticket-ID. Verwende den Projekt-, Repository- oder Workspace-Namen nie als automatisches Präfix, auch bei offenen Fragen. Nenne ihn nur, wenn er für das konkrete Thema inhaltlich nötig ist.
 - Meist 3–7 Wörter, etwa 60 Zeichen; mehrere prägende Themen dürfen mehr Platz brauchen. Keine vagen Sammelnamen, Floskeln oder unnötigen Statuswörter.
 - Themen nur aus dem Gespräch ableiten, nicht aus generierten Arbeitsverzeichnissen. Keine Details erfinden oder unbestätigte Erfolge behaupten; Geheimnisse und unnötige personenbezogene Angaben weglassen.
 - Ein verständliches Themen-Emoji plus Leerzeichen voranstellen; ohne passendes Symbol weglassen. Bei mehreren Themen Schwerpunkt oder gemeinsamen Gegenstand abbilden; zweites Emoji nur bei gleich wichtigen Themen und erkennbarem Suchnutzen. Bei Fortschritt, Rückfragen und Abschluss stabil halten, bei Schwerpunktwechsel anpassen. Reine Status-Emojis nur auf Wunsch.
